@@ -1,0 +1,38 @@
+# auditable-testing 用例规格模板
+# 对齐 quality-assurance/AGENTS.md §6.2 Test Case，扩展步骤级证据字段（test_data/expected/oracle/screenshot）。
+# 规则是真源：代码步骤与本文件 steps 1:1（同序同名），漂移即退回 Phase 1。
+
+case_id: T-0001
+ac_ref: PB-0000#AC-1        # 必须可追溯到 PO 验收标准（§6.2）
+title: 超额度转账被拒绝
+method: boundary            # equivalence | boundary | decision_table | state_transition |
+                            # combinatorial | exploratory | contract | data_reconciliation |
+                            # negative | concurrency | idempotency | rollback
+risk_ref: 资金越权风险        # 关联风险或质量属性（R-04）
+business_consequence: 越权转账导致资金损失   # 必填；答不出 → 不进回归集（R-04）
+precondition: 用户已登录且账户余额充足
+data_requirements: 测试账户 × 2（转出方、收款方）
+environment: QA_UI_BASE_URL + chromium
+tags: [regression, smoke, security]   # 涉及资金/权限/敏感数据必打 security（R-07）
+
+steps:
+  - step_id: 1
+    action: 在转账页面输入超过限额的金额并提交
+    test_data:                  # 本步输入数据，显式记录，禁止隐式推断
+      amount: 10001
+      limit: 10000
+      currency: CNY
+    expected: 返回错误码 LIMIT_EXCEEDED，转出方余额不变   # 确定性可判定，禁含不可测词（R-01）
+    oracle: automated           # automated | data_compare | log_audit | human_judgement
+    screenshot: true            # 每步证据截图，默认 true（证据非 oracle，R-02）
+  - step_id: 2
+    action: 查询转账后转出方余额
+    test_data:
+      account: ACC-001
+    expected: 余额等于 step_id 1 前的快照值 100000
+    oracle: data_compare
+    screenshot: true
+
+# oracle: human_judgement 的步骤必须同时给出：
+#   confidence: 0.0-1.0        # 置信度，必填（R-02）
+#   review_hint: 人工复核建议    # 必填
