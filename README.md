@@ -4,6 +4,8 @@
 
 收录各领域（软件工程、业务数据分析等）的 `AGENTS.md` 与 `skills`，为用户提供**有专业领域理论指导**的 AI Agents。
 
+[![Docs site](https://img.shields.io/badge/docs-GitHub%20Pages-8a2be2)](https://moonncat.github.io/agent-profiles/)
+
 ---
 
 ## 背景
