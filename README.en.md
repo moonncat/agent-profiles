@@ -4,6 +4,8 @@
 
 A collection of domain-specific `AGENTS.md` files and `skills` (software engineering, business data analysis, and more) for building AI Agents grounded in **professional domain theory**.
 
+[![Docs site](https://img.shields.io/badge/docs-GitHub%20Pages-8a2be2)](https://moonncat.github.io/agent-profiles/)
+
 ---
 
 ## Background

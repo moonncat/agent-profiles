@@ -1,0 +1,4 @@
+# generated site sources & build output
+/docs/src/
+/site/
+__pycache__/
