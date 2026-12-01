@@ -40,13 +40,25 @@
 agent-profiles/
 ├── README.md                          # 本文档（中文）
 ├── README.en.md                       # English version
-├── engineering/                       # 领域：软件工程
+├── engineering/                       # 领域：软件工程（职能域）
 │   ├── AGENTS.md                      #   领域 Agent：工程控制代理
 │   │                                  #   （熵评估 → MAPE-K 闭环 → 熵账本 → 硬卡点）
 │   └── skills/                        #   该领域的技能集
-│       └── unit-test-designer/        #     技能：单元测试设计
-│           └── SKILL.md               #     （理论→规则映射、阶段化工作流、停止准则）
-├── power-platform/                    # 领域：Power Platform 迁移
+│       ├── unit-test-designer/        #     技能：单元测试设计
+│       │   └── SKILL.md               #     （理论→规则映射、阶段化工作流、停止准则）
+│       └── github-jenkins-opencode/   #     技能：issue 驱动交付流水线
+│           └── SKILL.md
+├── banking/                           # 领域：银行业务（业务域）
+│   ├── AGENTS.md                      #   领域 Agent：产品负责人代理（通用内核+扩展钩子）
+│   └── BANK-EXTENSION-GUIDE.md        #   维护者向：银行扩展融合指南
+├── quality-assurance/                 # 领域：质量保障（职能域）
+│   ├── AGENTS.md                      #   领域 Agent：QA 验收代理（V&V + 门禁）
+│   └── skills/
+│       └── auditable-testing/         #     技能：可审计测试交付
+│           ├── SKILL.md
+│           ├── templates/             #     用例规格 + 步骤证据助手
+│           └── scripts/               #     报告生成器（零依赖）
+├── power-platform/                    # 领域：Power Platform 迁移（技术域）
 │   ├── AGENTS.md                      #   领域 Agent：迁移工程代理
 │   │                                  #   （基准唯一真源 → 六阶段工厂 → 传感器铁律 → 熔断）
 │   └── skills/                        #   该领域的技能集
@@ -64,6 +76,7 @@ agent-profiles/
 - `<domain>/AGENTS.md`：领域 Agent 系统提示词，一个领域一份。
 - `<domain>/skills/<skill-name>/SKILL.md`：技能定义，目录名即技能名，一个技能一个目录。
 - 新增领域直接新增同级目录即可，互不影响。
+- **领域划分轴**：可按业务域（如 banking）或职能域（如 engineering / quality-assurance）组织，也可按技术域（如 power-platform）；一域一目录，域内自成体系。维护者向文档（融合指南、扩展指南）与 AGENTS.md 分文件存放，保持 AGENTS.md 为纯系统提示词。
 
 ---
 

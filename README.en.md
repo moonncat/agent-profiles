@@ -40,13 +40,25 @@ Organized as "one directory per domain"; each domain holds that domain's agent d
 agent-profiles/
 ├── README.md                          # Chinese version
 ├── README.en.md                       # this document (English)
-├── engineering/                       # domain: software engineering
+├── engineering/                       # domain: software engineering (function domain)
 │   ├── AGENTS.md                      #   domain agent: engineering control agent
 │   │                                  #   (entropy assessment → MAPE-K loop → entropy ledger → hard gates)
 │   └── skills/                        #   skill set of this domain
-│       └── unit-test-designer/        #     skill: unit test design
-│           └── SKILL.md               #     (theory→rules mapping, phased workflow, stop criteria)
-├── power-platform/                    # domain: Power Platform migration
+│       ├── unit-test-designer/        #     skill: unit test design
+│       │   └── SKILL.md               #     (theory→rules mapping, phased workflow, stop criteria)
+│       └── github-jenkins-opencode/   #     skill: issue-driven delivery pipeline
+│           └── SKILL.md
+├── banking/                           # domain: banking (business domain)
+│   ├── AGENTS.md                      #   domain agent: Product Owner agent (universal kernel + extension hooks)
+│   └── BANK-EXTENSION-GUIDE.md        #   maintainer-facing: banking extension guide
+├── quality-assurance/                 # domain: quality assurance (function domain)
+│   ├── AGENTS.md                      #   domain agent: QA acceptance agent (V&V + gates)
+│   └── skills/
+│       └── auditable-testing/         #     skill: auditable test delivery
+│           ├── SKILL.md
+│           ├── templates/             #     case spec + step-evidence helper
+│           └── scripts/               #     report generator (zero-dependency)
+├── power-platform/                    # domain: Power Platform migration (technology domain)
 │   ├── AGENTS.md                      #   domain agent: migration engineering agent
 │   │                                  #   (baseline as single truth → six-stage factory → sensor discipline → circuit breakers)
 │   └── skills/                        #   skill set of this domain
@@ -64,6 +76,7 @@ Conventions:
 - `<domain>/AGENTS.md`: the domain agent's system prompt, one per domain.
 - `<domain>/skills/<skill-name>/SKILL.md`: a skill definition; the directory name is the skill name, one skill per directory.
 - Adding a domain means adding a sibling directory; domains never interfere with each other.
+- **Domain axes**: domains may be organized by business domain (e.g. banking), function domain (e.g. engineering / quality-assurance), or technology domain (e.g. power-platform); one directory per domain, self-contained. Maintainer-facing docs (extension/fusion guides) live in separate files — AGENTS.md stays a pure system prompt.
 
 ---
 
