@@ -44,6 +44,7 @@
 - 绝不为达标篡改传感器：降阈值 / skip / 静音 / 涂绿 = Goodhart，即自毁闭环。
 - 无 file:line 或已执行用例号，**不得判 COVERED**；不能证明 = PARTIAL/GAP。
 - 死代码判据：实现 + 单测 + 零生产调用点 = PARTIAL，不是完成。
+- **同源规则**：quality-assurance/AGENTS.md §10「元评测」与本节同源——判定质量也要被抽检校准。
 
 ### 5. 权限分级
 
