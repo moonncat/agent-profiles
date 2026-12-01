@@ -4,7 +4,7 @@
 // 输入: evidence 目录（run.json + 案片段 T-*.json + 截图）或已合并的 manifest.json {run, acceptance, cases}
 // 输出: <out-dir>/report.md（§6.4 形态）+ <out-dir>/report.html（自包含，截图 base64 内嵌）
 // 判定规则（机械执行，不容解释）:
-//   R1 步骤缺截图或缺断言、business_conformance 为空 ⇒ 案 = BLOCKED（永不 PASS）
+//   R1 步骤缺截图或缺断言、business_consequence 为空 ⇒ 案 = BLOCKED（永不 PASS）
 //   R2 案内任一断言 fail ⇒ 案 = fail
 //   R3 decision: 任一 fail → REJECT；否则任一 blocked → BLOCKED；
 //      全 pass 但 ac_not_verified 非空 → PASS_WITH_CONDITIONS；否则 PASS

@@ -49,6 +49,16 @@ nav:
           - SKILL.md: src/engineering/skills/unit-test-designer/SKILL.md
       - github-jenkins-opencode:
           - SKILL.md: src/engineering/skills/github-jenkins-opencode/SKILL.md
+  - Banking:
+      - Overview: banking/index.md
+      - AGENTS.md: src/banking/AGENTS.md
+      - Extension Guide: src/banking/BANK-EXTENSION-GUIDE.md
+  - Quality Assurance:
+      - Overview: quality-assurance/index.md
+      - AGENTS.md: src/quality-assurance/AGENTS.md
+      - auditable-testing:
+          - Overview: quality-assurance/skills/auditable-testing/index.md
+          - SKILL.md: src/quality-assurance/skills/auditable-testing/SKILL.md
   - Power Platform:
       - Overview: power-platform/index.md
       - AGENTS.md: src/power-platform/AGENTS.md

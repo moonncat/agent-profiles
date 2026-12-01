@@ -1,4 +1,7 @@
 ---
+name: auditable-testing
+description: 可审计测试交付：用例设计 → 测试代码 → 步骤级证据 → 合并报告；每步「test_data / expected / 断言+截图」三元组，判定机械执行不容解释
+---
 
 # auditable-testing
 
@@ -24,9 +27,18 @@ output_artifacts:
   - evidence/<run>/            # run.json + 每案片段 JSON + <case>/step-NN.png
   - report/report.html         # 自包含合并报告（截图 base64 内嵌，可归档）
   - report/report.md           # §6.4 形态摘要 + 逐案明细
+provenance: 可审计测试交付实践提炼（匿名化）；规则对齐 quality-assurance/AGENTS.md 约束 R-01..R-10
 ```
 
 **一句话立场**：截图是证据，断言才是预言。每一步都必须留下「做了什么（test_data）/ 期望什么（expected）/ 证明了什么（断言 + 截图）」三元组；缺任何一角，该用例的结论只能是 `BLOCKED`。
+
+## 与同仓技能的分工
+
+| 技能 / 文件 | 分工 |
+|---|---|
+| unit-test-designer（engineering） | 用例设计方法与充分性（变异得分、双轨用例）；本技能不复制其设计法，引用 §9 方法映射选型 |
+| power-platform-migration（power-platform） | 迁移域的基准对账与平价审计；本技能的证据三元组/机械判定与其「无证据不涂绿」同源 |
+| quality-assurance/AGENTS.md | 验收判定的规则真源（R-01..R-10、G0–G6 门禁、§6 Schema）；本技能只做执行与取证 |
 
 ---
 
@@ -132,20 +144,30 @@ output_artifacts:
 
 ---
 
-## 7. 失败模式库
+## 7. 失败模式库（症状 → 根因 → 规则）
 
-| 症状 | 最可能根因 | 修复 |
-|---|---|---|
-| 报告全绿但无截图 | 未用 `step()` 包裹、只用裸 `test.step` | 用 `templates/evidence-step.ts` 重写步骤 |
-| PASS 但明细缺步骤数据 | test_data 未传入 `step()` | 数据显式传参，禁止从上下文隐式推断 |
-| 截图有、断言空 | 用截图当预言（违 R-02） | 每步补确定性断言，截图降级为证据 |
-| 失败被重跑抹平 | 合并了多次 run | 保留首个 run_id 的 manifest；重跑单独出报告 |
-| verdict 与明细不一致 | 手改报告或绕过生成器 | 报告只能由 `generate-report.mjs` 产出 |
-| 步骤与用例规格漂移 | 代码先行、yaml 未回写 | 以 yaml 为真源；漂移即退回 Phase 1 |
+| # | 症状 | 最可能根因 | 修复 |
+|---|---|---|---|
+| AT-1 | 报告全绿但无截图 | 未用 `step()` 包裹、只用裸 `test.step` | 用 `templates/evidence-step.ts` 重写步骤 |
+| AT-2 | PASS 但明细缺步骤数据 | test_data 未传入 `step()` | 数据显式传参，禁止从上下文隐式推断 |
+| AT-3 | 截图有、断言空 | 用截图当预言（违 R-02） | 每步补确定性断言，截图降级为证据 |
+| AT-4 | 失败被重跑抹平 | 合并了多次 run | 保留首个 run_id 的 manifest；重跑单独出报告 |
+| AT-5 | verdict 与明细不一致 | 手改报告或绕过生成器 | 报告只能由 `generate-report.mjs` 产出 |
+| AT-6 | 步骤与用例规格漂移 | 代码先行、yaml 未回写 | 以 yaml 为真源；漂移即退回 Phase 1 |
 
 ---
 
-## 8. 附录：目录布局
+## 8. 新项目落地清单
+
+- [ ] `cases/`、`tests/`、`evidence/`、`report/` 四目录布局就位
+- [ ] 用例 yaml 过 `templates/test-case.yaml` 字段自检，ac_ref 可追溯到 PO 验收标准
+- [ ] 步骤统一用 `templates/evidence-step.ts` 包裹（禁裸 `test.step`）
+- [ ] `generate-report.mjs` 为唯一报告出口，判定规则未被改写
+- [ ] run_id 唯一性约定入团队规程（重跑 = 新目录，禁并入原 verdict）
+
+---
+
+## 9. 支持文件（目录布局）
 
 ```
 quality-assurance/skills/auditable-testing/
