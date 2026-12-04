@@ -1,4 +1,6 @@
-
+---
+name: unit-test-designer
+description: 设计与评审 Java/C# 单元测试，以变异得分作为测试充分性的主要指标
 ---
 
 # unit-test-designer

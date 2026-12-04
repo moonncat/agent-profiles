@@ -46,7 +46,11 @@ agent-profiles/
 │   └── skills/                        #   skill set of this domain
 │       ├── unit-test-designer/        #     skill: unit test design
 │       │   └── SKILL.md               #     (theory→rules mapping, phased workflow, stop criteria)
-│       └── github-jenkins-opencode/   #     skill: issue-driven delivery pipeline
+│       ├── github-jenkins-opencode/   #     skill: issue-driven delivery pipeline
+│       │   └── SKILL.md
+│       ├── headless-agent-guardrails/ #     skill: headless executor approval loop & wedge protection
+│       │   └── SKILL.md
+│       └── opencode-orchestration/    #     skill: opencode executor dispatch orchestration
 │           └── SKILL.md
 ├── banking/                           # domain: banking (business domain)
 │   ├── AGENTS.md                      #   domain agent: Product Owner agent (universal kernel + extension hooks)

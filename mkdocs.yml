@@ -51,6 +51,8 @@ nav:
           - SKILL.md: src/engineering/skills/github-jenkins-opencode/SKILL.md
       - headless-agent-guardrails:
           - SKILL.md: src/engineering/skills/headless-agent-guardrails/SKILL.md
+      - opencode-orchestration:
+          - SKILL.md: src/engineering/skills/opencode-orchestration/SKILL.md
   - Banking:
       - Overview: banking/index.md
       - AGENTS.md: src/banking/AGENTS.md

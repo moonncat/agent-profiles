@@ -48,7 +48,9 @@ agent-profiles/
 │       │   └── SKILL.md               #     （理论→规则映射、阶段化工作流、停止准则）
 │       ├── github-jenkins-opencode/   #     技能：issue 驱动交付流水线
 │       │   └── SKILL.md
-│       └── headless-agent-guardrails/ #     技能：无人值守执行器审批回路与楔死防护
+│       ├── headless-agent-guardrails/ #     技能：无人值守执行器审批回路与楔死防护
+│       │   └── SKILL.md
+│       └── opencode-orchestration/    #     技能：opencode 执行器调度编排
 │           └── SKILL.md
 ├── banking/                           # 领域：银行业务（业务域）
 │   ├── AGENTS.md                      #   领域 Agent：产品负责人代理（通用内核+扩展钩子）
