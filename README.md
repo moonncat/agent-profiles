@@ -46,8 +46,10 @@ agent-profiles/
 │   └── skills/                        #   该领域的技能集
 │       ├── unit-test-designer/        #     技能：单元测试设计
 │       │   └── SKILL.md               #     （理论→规则映射、阶段化工作流、停止准则）
-│       └── github-jenkins-opencode/   #     技能：issue 驱动交付流水线
-│           └── SKILL.md
+│       ├── github-jenkins-opencode/   #     技能：issue 驱动交付流水线
+│       │   └── SKILL.md
+│       └── agent-scheduler-hardening/ #     技能：agent 调度器可靠性硬化
+│           └── SKILL.md               #     （预算一致性、硬杀留证、状态卫生、overlap 判读）
 ├── banking/                           # 领域：银行业务（业务域）
 │   ├── AGENTS.md                      #   领域 Agent：产品负责人代理（通用内核+扩展钩子）
 │   └── BANK-EXTENSION-GUIDE.md        #   维护者向：银行扩展融合指南
