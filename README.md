@@ -50,8 +50,10 @@ agent-profiles/
 │       │   └── SKILL.md
 │       ├── headless-agent-guardrails/ #     技能：无人值守执行器审批回路与楔死防护
 │       │   └── SKILL.md
-│       └── opencode-orchestration/    #     技能：opencode 执行器调度编排
-│           └── SKILL.md
+│       ├── opencode-orchestration/    #     技能：opencode 执行器调度编排
+│       │   └── SKILL.md
+│       └── agent-scheduler-hardening/ #     技能：agent 调度器可靠性硬化
+│           └── SKILL.md               #     （预算一致性、硬杀留证、状态卫生、overlap 判读）
 ├── banking/                           # 领域：银行业务（业务域）
 │   ├── AGENTS.md                      #   领域 Agent：产品负责人代理（通用内核+扩展钩子）
 │   └── BANK-EXTENSION-GUIDE.md        #   维护者向：银行扩展融合指南
