@@ -55,7 +55,7 @@ agent-profiles/
 │       └── agent-scheduler-hardening/ #     skill: agent scheduler reliability hardening
 │           └── SKILL.md               #     (budget consistency, kill evidence, artifact hygiene)
 ├── banking/                           # domain: banking (business domain)
-│   ├── AGENTS.md                      #   domain agent: Product Owner agent (universal kernel + extension hooks)
+│   ├── AGENTS.md                      #   domain agent: business analyst agent (global business architecture / integration points / data impact)
 │   └── BANK-EXTENSION-GUIDE.md        #   maintainer-facing: banking extension guide
 ├── quality-assurance/                 # domain: quality assurance (function domain)
 │   ├── AGENTS.md                      #   domain agent: QA acceptance agent (V&V + gates)

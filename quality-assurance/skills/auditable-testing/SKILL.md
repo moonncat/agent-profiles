@@ -46,7 +46,7 @@ provenance: 可审计测试交付实践提炼（匿名化）；规则对齐 qual
 
 | 理论支柱（QA 约束） | 本技能落地为 |
 |---|---|
-| R-01 需求可验证性 | 步骤 `expected` 必须确定性可判定；写不出可判定的期望 → 退回 PO，不自行解释 |
+| R-01 需求可验证性 | 步骤 `expected` 必须确定性可判定；写不出可判定的期望 → 退回业务分析师，不自行解释 |
 | R-02 测试预言问题 | 判定只认断言（expect / 契约 / 数据比对）；**截图是证据不是 oracle**；`human_judgement` 必须附 confidence 与人工复核建议 |
 | R-03 覆盖准则 | 报告必须同时给出已验证 AC 与 `ac_not_verified`（必填，不得省略）；证据缺口显式列出 |
 | R-04 风险驱动 | 每条用例必填 `business_consequence`（失败意味着什么业务后果）；答不出的用例不进回归集 |
@@ -74,10 +74,10 @@ provenance: 可审计测试交付实践提炼（匿名化）；规则对齐 qual
 ## 3. 工作流（四阶段，证据链任一环断裂即停）
 
 ### Phase 1｜用例设计 → `cases/T-XXXX.yaml`
-1. 从 PO 验收标准（ac_ref）出发，按 QA AGENTS.md §9 方法映射选设计方法（等价类 / 边界值 / 判定表 / 状态迁移 / 幂等 / 回滚…）。
+1. 从业务分析师的验收口径建议（ac_ref）出发，按 QA AGENTS.md §9 方法映射选设计方法（等价类 / 边界值 / 判定表 / 状态迁移 / 幂等 / 回滚…）。
 2. 每步写 `action / test_data / expected / oracle`；`expected` 禁含"正常、友好、及时"等不可测词（R-01）。
 3. 填 `business_consequence`（R-04）；资金 / 权限 / 敏感数据场景打 `security` 标签（R-07）。
-完成判据：yaml 过 `templates/test-case.yaml` 字段自检；每步 expected 可判定；ac_ref 在 PO backlog 中存在。
+完成判据：yaml 过 `templates/test-case.yaml` 字段自检；每步 expected 可判定；ac_ref 在业务分析师需求解构树中存在。
 
 ### Phase 2｜测试代码实现 → `tests/T-XXXX.spec.ts`
 1. 代码步骤与 yaml 步骤 **1:1**（同序同名），每步用 `step(page, name, data, fn)` 包裹。
@@ -113,7 +113,7 @@ provenance: 可审计测试交付实践提炼（匿名化）；规则对齐 qual
 ```json
 {
   "case_id": "T-0001",
-  "ac_ref": "PB-0000#AC-1",
+  "ac_ref": "RN-0000#AC-1",
   "title": "超额度转账被拒绝",
   "method": "boundary",
   "business_consequence": "越权转账导致资金损失",
@@ -160,7 +160,7 @@ provenance: 可审计测试交付实践提炼（匿名化）；规则对齐 qual
 ## 8. 新项目落地清单
 
 - [ ] `cases/`、`tests/`、`evidence/`、`report/` 四目录布局就位
-- [ ] 用例 yaml 过 `templates/test-case.yaml` 字段自检，ac_ref 可追溯到 PO 验收标准
+- [ ] 用例 yaml 过 `templates/test-case.yaml` 字段自检，ac_ref 可追溯到需求解构树条目（业务分析师 5.1）
 - [ ] 步骤统一用 `templates/evidence-step.ts` 包裹（禁裸 `test.step`）
 - [ ] `generate-report.mjs` 为唯一报告出口，判定规则未被改写
 - [ ] run_id 唯一性约定入团队规程（重跑 = 新目录，禁并入原 verdict）
