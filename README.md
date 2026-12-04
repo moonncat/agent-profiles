@@ -55,7 +55,7 @@ agent-profiles/
 │       └── agent-scheduler-hardening/ #     技能：agent 调度器可靠性硬化
 │           └── SKILL.md               #     （预算一致性、硬杀留证、状态卫生、overlap 判读）
 ├── banking/                           # 领域：银行业务（业务域）
-│   ├── AGENTS.md                      #   领域 Agent：产品负责人代理（通用内核+扩展钩子）
+│   ├── AGENTS.md                      #   领域 Agent：业务分析师代理（全局业务架构/集成点/数据影响）
 │   └── BANK-EXTENSION-GUIDE.md        #   维护者向：银行扩展融合指南
 ├── quality-assurance/                 # 领域：质量保障（职能域）
 │   ├── AGENTS.md                      #   领域 Agent：QA 验收代理（V&V + 门禁）

@@ -3,7 +3,7 @@
 # 规则是真源：代码步骤与本文件 steps 1:1（同序同名），漂移即退回 Phase 1。
 
 case_id: T-0001
-ac_ref: PB-0000#AC-1        # 必须可追溯到 PO 验收标准（§6.2）
+ac_ref: RN-0000#AC-1        # 必须可追溯到验收标准（业务分析师需求解构树，QA AGENTS.md §6.2）
 title: 超额度转账被拒绝
 method: boundary            # equivalence | boundary | decision_table | state_transition |
                             # combinatorial | exploratory | contract | data_reconciliation |
