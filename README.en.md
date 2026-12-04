@@ -48,6 +48,10 @@ agent-profiles/
 │       │   └── SKILL.md               #     (theory→rules mapping, phased workflow, stop criteria)
 │       ├── github-jenkins-opencode/   #     skill: issue-driven delivery pipeline
 │       │   └── SKILL.md
+│       ├── headless-agent-guardrails/ #     skill: headless executor approval loop & wedge protection
+│       │   └── SKILL.md
+│       ├── opencode-orchestration/    #     skill: opencode executor dispatch orchestration
+│       │   └── SKILL.md
 │       └── agent-scheduler-hardening/ #     skill: agent scheduler reliability hardening
 │           └── SKILL.md               #     (budget consistency, kill evidence, artifact hygiene)
 ├── banking/                           # domain: banking (business domain)

@@ -49,6 +49,10 @@ nav:
           - SKILL.md: src/engineering/skills/unit-test-designer/SKILL.md
       - github-jenkins-opencode:
           - SKILL.md: src/engineering/skills/github-jenkins-opencode/SKILL.md
+      - headless-agent-guardrails:
+          - SKILL.md: src/engineering/skills/headless-agent-guardrails/SKILL.md
+      - opencode-orchestration:
+          - SKILL.md: src/engineering/skills/opencode-orchestration/SKILL.md
       - agent-scheduler-hardening:
           - SKILL.md: src/engineering/skills/agent-scheduler-hardening/SKILL.md
   - Banking:
