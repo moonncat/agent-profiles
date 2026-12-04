@@ -2,7 +2,9 @@
 
 [English](./README.en.md)
 
-收录各领域（软件工程、业务数据分析等）的 `AGENT.md` 与 `skills`，为用户提供**有专业领域理论指导**的 AI Agents。
+收录各领域（软件工程、业务数据分析等）的 `AGENTS.md` 与 `skills`，为用户提供**有专业领域理论指导**的 AI Agents。
+
+[![Docs site](https://img.shields.io/badge/docs-GitHub%20Pages-8a2be2)](https://moonncat.github.io/agent-profiles/)
 
 ---
 
@@ -14,7 +16,7 @@
 
 本仓库按领域沉淀两类产物：
 
-- **`AGENT.md`**：领域 Agent 的系统提示词，定义身份、原则、执行模型与硬约束，决定 Agent「以什么方式工作」；
+- **`AGENTS.md`**：领域 Agent 的系统提示词，定义身份、原则、执行模型与硬约束，决定 Agent「以什么方式工作」；
 - **`skills/`**：面向具体任务的可复用技能，把领域理论拆成阶段化流程与自检清单，决定 Agent「接到某类任务时怎么做」。
 
 文件本身与具体 Agent 平台解耦，可接入 opencode、Claude Code 等支持自定义 agent / skill 的工具。
@@ -23,7 +25,7 @@
 
 ## 目标
 
-1. **沉淀领域资产**：按领域沉淀 `AGENT.md` 与 skills，逐步覆盖软件工程、业务数据分析等方向。
+1. **沉淀领域资产**：按领域沉淀 `AGENTS.md` 与 skills，逐步覆盖软件工程、业务数据分析等方向。
 2. **理论落到规则**：不写空泛的「专家人设」，而是把领域理论转成可判定的硬规则、阈值、卡点与阶段化流程。
 3. **平台无关、随处可用**：同一份文件可接入不同 Agent 平台，接入成本只在补一段 frontmatter。
 4. **可评审、可演进**：所有内容以 Markdown 入库、走版本管理，可被 PR 评审、可追踪演进。
@@ -38,23 +40,45 @@
 agent-profiles/
 ├── README.md                          # 本文档（中文）
 ├── README.en.md                       # English version
-├── engineering/                       # 领域：软件工程
-│   ├── AGENT.md                       #   领域 Agent：工程控制代理
+├── engineering/                       # 领域：软件工程（职能域）
+│   ├── AGENTS.md                      #   领域 Agent：工程控制代理
 │   │                                  #   （熵评估 → MAPE-K 闭环 → 熵账本 → 硬卡点）
 │   └── skills/                        #   该领域的技能集
-│       └── unit-test-designer/        #     技能：单元测试设计
-│           └── SKILL.md               #     （理论→规则映射、阶段化工作流、停止准则）
+│       ├── unit-test-designer/        #     技能：单元测试设计
+│       │   └── SKILL.md               #     （理论→规则映射、阶段化工作流、停止准则）
+│       ├── github-jenkins-opencode/   #     技能：issue 驱动交付流水线
+│       │   └── SKILL.md
+│       └── headless-agent-guardrails/ #     技能：无人值守执行器审批回路与楔死防护
+│           └── SKILL.md
+├── banking/                           # 领域：银行业务（业务域）
+│   ├── AGENTS.md                      #   领域 Agent：产品负责人代理（通用内核+扩展钩子）
+│   └── BANK-EXTENSION-GUIDE.md        #   维护者向：银行扩展融合指南
+├── quality-assurance/                 # 领域：质量保障（职能域）
+│   ├── AGENTS.md                      #   领域 Agent：QA 验收代理（V&V + 门禁）
+│   └── skills/
+│       └── auditable-testing/         #     技能：可审计测试交付
+│           ├── SKILL.md
+│           ├── templates/             #     用例规格 + 步骤证据助手
+│           └── scripts/               #     报告生成器（零依赖）
+├── power-platform/                    # 领域：Power Platform 迁移（技术域）
+│   ├── AGENTS.md                      #   领域 Agent：迁移工程代理
+│   │                                  #   （基准唯一真源 → 六阶段工厂 → 传感器铁律 → 熔断）
+│   └── skills/                        #   该领域的技能集
+│       └── power-platform-migration/  #     技能：迁移全流程
+│           ├── SKILL.md               #     （理论→规则映射、六阶段工作流、停止准则）
+│           └── references/            #     （10 篇支持文件：总览/流程/REA/架构/闸门/清单/决策树/循环/公约/约束）
 └── <domain>/                          # 未来领域（如 business-data-analysis）
-    ├── AGENT.md                       #   该领域的 Agent 定义
+    ├── AGENTS.md                      #   该领域的 Agent 定义
     └── skills/
         └── <skill-name>/SKILL.md      #   该领域的技能定义
 ```
 
 约定：
 
-- `<domain>/AGENT.md`：领域 Agent 系统提示词，一个领域一份。
+- `<domain>/AGENTS.md`：领域 Agent 系统提示词，一个领域一份。
 - `<domain>/skills/<skill-name>/SKILL.md`：技能定义，目录名即技能名，一个技能一个目录。
 - 新增领域直接新增同级目录即可，互不影响。
+- **领域划分轴**：可按业务域（如 banking）或职能域（如 engineering / quality-assurance）组织，也可按技术域（如 power-platform）；一域一目录，域内自成体系。维护者向文档（融合指南、扩展指南）与 AGENTS.md 分文件存放，保持 AGENTS.md 为纯系统提示词。
 
 ---
 
@@ -71,23 +95,23 @@ git clone https://github.com/moonncat/agent-profiles.git ~/agent-profiles
 cd your-project
 ```
 
-### 1. 接入 AGENT.md
+### 1. 接入 AGENTS.md
 
 opencode 的 markdown agent 放在 `.opencode/agents/<name>.md`，**文件名即 agent 名称**。
 
 ```bash
 mkdir -p .opencode/agents
-cp ~/agent-profiles/engineering/AGENT.md .opencode/agents/engineering.md
+cp ~/agent-profiles/engineering/AGENTS.md .opencode/agents/engineering.md
 ```
 
-`AGENT.md` 是平台无关的正文，接入时需在文件**顶部补充 frontmatter**（`description` 为必填项）：
+`AGENTS.md` 是平台无关的正文，接入时需在文件**顶部补充 frontmatter**（`description` 为必填项）：
 
 ```yaml
 ---
 description: 软件工程领域的工程控制代理，以熵评估与 MAPE-K 闭环约束代码变更
 mode: all
 ---
-（原 AGENT.md 正文保持不变……）
+（原 AGENTS.md 正文保持不变……）
 ```
 
 可选字段：`mode`（`primary` / `subagent` / `all`）、`model`、`temperature`、`permission` 等，详见 [opencode Agents 文档](https://opencode.ai/docs/agents/)。
@@ -137,4 +161,4 @@ opencode
 
 ## 贡献
 
-新增领域或技能：在根目录新建（或扩展）`<domain>/` 目录，按上述约定放置 `AGENT.md` 与 `skills/<skill-name>/SKILL.md`，提交 PR 即可。内容要求：**理论有出处、规则可判定、流程可执行**。
+新增领域或技能：在根目录新建（或扩展）`<domain>/` 目录，按上述约定放置 `AGENTS.md` 与 `skills/<skill-name>/SKILL.md`，提交 PR 即可。内容要求：**理论有出处、规则可判定、流程可执行**。

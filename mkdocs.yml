@@ -1,0 +1,94 @@
+site_name: agent-profiles
+site_description: Theory-driven AI agents and skills for professional engineering — AGENTS.md + skills, decidable rules, executable workflows
+site_url: https://moonncat.github.io/agent-profiles/
+repo_url: https://github.com/moonncat/agent-profiles
+repo_name: moonncat/agent-profiles
+edit_uri: ""
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - assets/stylesheets/extra.css
+extra_javascript:
+  - assets/javascripts/extra.js
+
+nav:
+  - Home: index.md
+  - Engineering:
+      - Overview: engineering/index.md
+      - AGENTS.md: src/engineering/AGENTS.md
+      - unit-test-designer:
+          - Overview: engineering/skills/unit-test-designer/index.md
+          - SKILL.md: src/engineering/skills/unit-test-designer/SKILL.md
+      - github-jenkins-opencode:
+          - SKILL.md: src/engineering/skills/github-jenkins-opencode/SKILL.md
+      - headless-agent-guardrails:
+          - SKILL.md: src/engineering/skills/headless-agent-guardrails/SKILL.md
+  - Banking:
+      - Overview: banking/index.md
+      - AGENTS.md: src/banking/AGENTS.md
+      - Extension Guide: src/banking/BANK-EXTENSION-GUIDE.md
+  - Quality Assurance:
+      - Overview: quality-assurance/index.md
+      - AGENTS.md: src/quality-assurance/AGENTS.md
+      - auditable-testing:
+          - Overview: quality-assurance/skills/auditable-testing/index.md
+          - SKILL.md: src/quality-assurance/skills/auditable-testing/SKILL.md
+  - Power Platform:
+      - Overview: power-platform/index.md
+      - AGENTS.md: src/power-platform/AGENTS.md
+      - power-platform-migration:
+          - Overview: power-platform/skills/power-platform-migration/index.md
+          - SKILL.md: src/power-platform/skills/power-platform-migration/SKILL.md
+          - References:
+              - 00 Overview: src/power-platform/skills/power-platform-migration/references/00-overview.md
+              - 01 Migration Process: src/power-platform/skills/power-platform-migration/references/01-migration-process.md
+              - 02 REA & Inventory: src/power-platform/skills/power-platform-migration/references/02-rea-and-inventory.md
+              - 03 Target Architecture: src/power-platform/skills/power-platform-migration/references/03-target-architecture.md
+              - 04 Quality Gates: src/power-platform/skills/power-platform-migration/references/04-quality-gates.md
+              - 05 Checklists & Templates: src/power-platform/skills/power-platform-migration/references/05-checklists-and-templates.md
+              - 06 Decision Tree: src/power-platform/skills/power-platform-migration/references/06-decision-tree.md
+              - 07 Agent Execution Loop: src/power-platform/skills/power-platform-migration/references/07-agent-execution-loop.md
+              - Conventions: src/power-platform/skills/power-platform-migration/references/conventions.md
+              - Platform Constraints: src/power-platform/skills/power-platform-migration/references/platform-constraints.md
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
