@@ -70,6 +70,7 @@ provenance: 多个真实迁移项目实证提炼（匿名化）；理论出处�
 - [ ] 基线落纸先于编码；死代码已审计（实现+单测+零调用点 = PARTIAL）
 - [ ] 权限矩阵逐格有测试（含负向/IDOR）
 - [ ] 只进不出的 artifact 均有留存策略 + 容量上限
+- [ ] gap 复查跑过：归属矩阵无无主项、悬空引用清零（references/08）
 - [ ] 双实现并存处已收敛或明确分工
 - [ ] 每个关闭项贴了测量证据
 
@@ -83,6 +84,7 @@ provenance: 多个真实迁移项目实证提炼（匿名化）；理论出处�
 | PPM-4 | 假完成（死 bean 入库） | 只看实现+单测 | 必查零调用点/双实现/只进不出三漂移 |
 | PPM-5 | 排期失控 | 无校准数据 | 动作数→工单数→人天折算；无历史先跑 1 条流原型计时 |
 | PPM-6 | 验收卡死 | decision_pending 无主 | Stage 5 前指定裁决人；超时 fail-safe + 升级 |
+| PPM-7 | 发完单才发现需求漏 | 覆盖只对账「实现 vs 基线」，没对账「源资产 vs 工单归属」 | 每批发单前跑 gap 复查（references/08）：归属矩阵 + 悬空引用扫描 |
 
 ## 7. 新项目落地清单
 
@@ -104,5 +106,6 @@ provenance: 多个真实迁移项目实证提炼（匿名化）；理论出处�
 | 05-checklists-and-templates.md | 开工清单、每流 checklist、验收模板 |
 | 06-decision-tree.md | 决策树 D1–D28（含权限分级 D28） |
 | 07-agent-execution-loop.md | agent 执行循环装配与多 lane 并行 |
+| 08-source-tracing.md | 批量 gap 复查：对账三角、悬空引用扫描、隐性规则挖掘、死代码判据 |
 | conventions.md | 公式/连接器映射、鉴权、韧性模式 |
 | platform-constraints.md | code app 约束与许可（带时效标注） |
