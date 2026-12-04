@@ -53,6 +53,8 @@ nav:
           - SKILL.md: src/engineering/skills/headless-agent-guardrails/SKILL.md
       - opencode-orchestration:
           - SKILL.md: src/engineering/skills/opencode-orchestration/SKILL.md
+      - agent-scheduler-hardening:
+          - SKILL.md: src/engineering/skills/agent-scheduler-hardening/SKILL.md
   - Banking:
       - Overview: banking/index.md
       - AGENTS.md: src/banking/AGENTS.md
