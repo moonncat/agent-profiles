@@ -52,8 +52,10 @@ agent-profiles/
 │       │   └── SKILL.md
 │       ├── opencode-orchestration/    #     技能：opencode 执行器调度编排
 │       │   └── SKILL.md
-│       └── agent-scheduler-hardening/ #     技能：agent 调度器可靠性硬化
-│           └── SKILL.md               #     （预算一致性、硬杀留证、状态卫生、overlap 判读）
+│       ├── agent-scheduler-hardening/ #     技能：agent 调度器可靠性硬化
+│       │   └── SKILL.md               #     （预算一致性、硬杀留证、状态卫生、overlap 判读）
+│       └── pipeline-meta-review/      #     技能：交付流水线二阶复盘
+│           └── SKILL.md               #     （传感器评估、规则最小演化、TTL/命中、自灭熔断）
 ├── banking/                           # 领域：银行业务（业务域）
 │   ├── AGENTS.md                      #   领域 Agent：业务分析师代理（全局业务架构/集成点/数据影响）
 │   └── BANK-EXTENSION-GUIDE.md        #   维护者向：银行扩展融合指南

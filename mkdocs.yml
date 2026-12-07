@@ -55,6 +55,8 @@ nav:
           - SKILL.md: src/engineering/skills/opencode-orchestration/SKILL.md
       - agent-scheduler-hardening:
           - SKILL.md: src/engineering/skills/agent-scheduler-hardening/SKILL.md
+      - pipeline-meta-review:
+          - SKILL.md: src/engineering/skills/pipeline-meta-review/SKILL.md
   - Banking:
       - Overview: banking/index.md
       - AGENTS.md: src/banking/AGENTS.md
