@@ -33,3 +33,4 @@ Every other skill here hardens one layer of the first-order loop; this one keeps
 ## Read the source
 
 - [SKILL.md (Chinese)](../../../src/engineering/skills/pipeline-meta-review/SKILL.md) — loop contract, trigger criteria, ledger & breakers; `references/` carries the sensor contract, review-round prompt template, and ledger template
+- [Double-loop control diagram](../../index.md#control-model) — how the first-order and second-order loops connect (domain page)

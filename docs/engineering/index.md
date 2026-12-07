@@ -17,6 +17,16 @@
 | **Sensor discipline** | Compilers &gt; architecture guards &gt; tests + mutation score &gt; churn &gt; metrics &gt; **LLM self-review (highest bias, never the only feedback)** |
 | **Hard stop** | Tampering with sensors to pass a gate = Goodhart = self-destructed loop |
 
+## Control model · 双环控制（一阶 × 二阶） { #control-model }
+
+<img src="../assets/images/double-loop-control.svg" alt="Double-Loop Control: the inner single loop governs code behavior; the outer double loop governs the rules" style="max-width:100%;border-radius:8px;">
+
+- **Inner loop (single loop)** — governs code behavior: sense → compare → decide → act → artifacts, always against the contract baseline.
+- **Outer loop (double loop)** — governs the *rules* themselves: metrics read from the ticket ledger → trigger criteria → **at most one** rule change per round → human ruling → carriers (skill / gate / template) → ledger with TTL + hit counts.
+- **Only four edges connect the loops** — ① ledger → sensor (the ticket ledger is the meta loop's only data source), ② rule change → carrier (it changes rules, never code), ③ rate limit (anti-overshoot), ④ self-terminating breakers (the meta loop is itself closed — it slows down and retires itself by data).
+
+Theory anchor: Argyris & Schön double-loop learning — the inner loop improves action under given rules; the outer loop improves the rules.
+
 ## Skills in this domain
 
 | Skill | What it does |
