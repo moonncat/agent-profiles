@@ -86,18 +86,30 @@
 </section>
 
 <section class="band band-domains" id="domains" markdown="0">
-  <h2 class="band-title">Two domains <span class="zh">· 两个领域</span></h2>
+  <h2 class="band-title">Four domains <span class="zh">· 四个领域</span></h2>
   <div class="domain-grid">
     <a class="domain-card reveal" href="engineering/">
       <div class="domain-icon">⚙️</div>
       <h3>Engineering</h3>
-      <p>Engineering-control agent: entropy pre-flight, MAPE-K closed loops, sensor discipline, hard gates. Skills for unit-test design and issue-driven delivery pipelines.</p>
+      <p>Engineering-control agent: entropy pre-flight, MAPE-K closed loops, sensor discipline, hard gates. Skills for unit-test design, issue-driven delivery pipelines, scheduler hardening, executor guardrails, orchestration, and second-order pipeline review.</p>
       <span class="domain-link">Explore →</span>
     </a>
     <a class="domain-card reveal" href="power-platform/">
       <div class="domain-icon">🔁</div>
       <h3>Power Platform Migration</h3>
       <p>Migration engineering agent: baseline-as-single-truth, six-stage factory, evidence-based acceptance, decision tree D1–D28, agent execution loops.</p>
+      <span class="domain-link">Explore →</span>
+    </a>
+    <a class="domain-card reveal" href="banking/">
+      <div class="domain-icon">🏦</div>
+      <h3>Banking</h3>
+      <p>Business analyst agent: map the business, decompose requirements to build-ready granularity, and answer implementation questions with evidence — so the team never has to guess.</p>
+      <span class="domain-link">Explore →</span>
+    </a>
+    <a class="domain-card reveal" href="quality-assurance/">
+      <div class="domain-icon">🧪</div>
+      <h3>Quality Assurance</h3>
+      <p>QA acceptance agent: Verification & Validation with evidence — both "passed" and "failed" carry proof, criteria, and a traceable chain.</p>
       <span class="domain-link">Explore →</span>
     </a>
   </div>

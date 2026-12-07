@@ -46,6 +46,7 @@
 | [05 Checklists](../src/power-platform/skills/power-platform-migration/references/05-checklists-and-templates.md) | Kick-off & per-flow checklists, templates |
 | [06 Decision tree](../src/power-platform/skills/power-platform-migration/references/06-decision-tree.md) | D1–D28 crossroads with criteria and defaults |
 | [07 Agent loop](../src/power-platform/skills/power-platform-migration/references/07-agent-execution-loop.md) | Knowledge base + issues + gates + executors, multi-lane |
+| [08 Source tracing](../src/power-platform/skills/power-platform-migration/references/08-source-tracing.md) | Batch gap review: attribution triangle, dangling-reference scan, hidden-rule mining |
 | [Conventions](../src/power-platform/skills/power-platform-migration/references/conventions.md) | Power Fx→Java/C# mapping, connector & resilience patterns |
 | [Platform constraints](../src/power-platform/skills/power-platform-migration/references/platform-constraints.md) | Code-app limits, licensing, app-only boundaries (time-stamped) |
 
