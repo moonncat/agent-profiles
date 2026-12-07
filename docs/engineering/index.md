@@ -22,7 +22,11 @@
 | Skill | What it does |
 |---|---|
 | [unit-test-designer](skills/unit-test-designer/index.md) | Design & review Java/C# unit tests with mutation score as the sufficiency metric — theory→rules mapping, phased workflow, stop criteria |
-| [github-jenkins-opencode](../src/engineering/skills/github-jenkins-opencode/SKILL.md) | Issue-driven delivery pipeline (git hosting + Jenkins + AI coding executor): comment state machine, gate lanes, idempotent dispatch |
+| [github-jenkins-opencode](skills/github-jenkins-opencode/index.md) | Issue-driven delivery pipeline (git hosting + Jenkins + AI coding executor): comment state machine, gate lanes, idempotent dispatch |
+| [agent-scheduler-hardening](skills/agent-scheduler-hardening/index.md) | Scheduler reliability contract: budget consistency, hard-kill evidence, artifact hygiene, overlap reading |
+| [headless-agent-guardrails](skills/headless-agent-guardrails/index.md) | Unattended executor guardrails: approval loops, question governance, stuck-detection and self-healing, functional probes |
+| [opencode-orchestration](skills/opencode-orchestration/index.md) | Executor dispatch orchestration: ticket pickup, idempotent dispatch, unblocking, exception recovery |
+| [pipeline-meta-review](skills/pipeline-meta-review/index.md) | Second-order review of the delivery pipeline: sensor-based assessment, minimal rule evolution, TTL/hit counts, self-terminating breakers |
 
 ## Why theory → rules
 
