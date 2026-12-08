@@ -54,9 +54,10 @@ agent-profiles/
 │       │   └── SKILL.md
 │       └── agent-scheduler-hardening/ #     skill: agent scheduler reliability hardening
 │           └── SKILL.md               #     (budget consistency, kill evidence, artifact hygiene)
-├── banking/                           # domain: banking (business domain)
-│   ├── AGENTS.md                      #   domain agent: business analyst agent (global business architecture / integration points / data impact)
-│   └── BANK-EXTENSION-GUIDE.md        #   maintainer-facing: banking extension guide
+├── business-analysis/                 # domain: business analysis (function domain)
+│   ├── AGENTS.md                      #   domain agent: business analyst agent (generic kernel + domain-extension hooks)
+│   └── extensions/
+│       └── banking.md                 #     banking domain overlay (maintainer-facing, copy as template)
 ├── quality-assurance/                 # domain: quality assurance (function domain)
 │   ├── AGENTS.md                      #   domain agent: QA acceptance agent (V&V + gates)
 │   └── skills/
@@ -82,7 +83,7 @@ Conventions:
 - `<domain>/AGENTS.md`: the domain agent's system prompt, one per domain.
 - `<domain>/skills/<skill-name>/SKILL.md`: a skill definition; the directory name is the skill name, one skill per directory.
 - Adding a domain means adding a sibling directory; domains never interfere with each other.
-- **Domain axes**: domains may be organized by business domain (e.g. banking), function domain (e.g. engineering / quality-assurance), or technology domain (e.g. power-platform); one directory per domain, self-contained. Maintainer-facing docs (extension/fusion guides) live in separate files — AGENTS.md stays a pure system prompt.
+- **Domain axes**: function domains (engineering / quality-assurance / business-analysis) and technology domains (e.g. power-platform) get one directory each; business-domain content lives as **overlay packs** under the function domain's `extensions/` (e.g. business-analysis/extensions/banking.md). Maintainer-facing docs live in separate files — AGENTS.md stays a pure system prompt.
 
 ---
 

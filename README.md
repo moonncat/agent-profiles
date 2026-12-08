@@ -54,9 +54,10 @@ agent-profiles/
 │       │   └── SKILL.md
 │       └── agent-scheduler-hardening/ #     技能：agent 调度器可靠性硬化
 │           └── SKILL.md               #     （预算一致性、硬杀留证、状态卫生、overlap 判读）
-├── banking/                           # 领域：银行业务（业务域）
-│   ├── AGENTS.md                      #   领域 Agent：业务分析师代理（全局业务架构/集成点/数据影响）
-│   └── BANK-EXTENSION-GUIDE.md        #   维护者向：银行扩展融合指南
+├── business-analysis/                 # 领域：业务分析（职能域）
+│   ├── AGENTS.md                      #   领域 Agent：业务分析师代理（通用内核 + 领域扩展钩子）
+│   └── extensions/
+│       └── banking.md                 #     银行领域叠加包（维护者向，可复制模板）
 ├── quality-assurance/                 # 领域：质量保障（职能域）
 │   ├── AGENTS.md                      #   领域 Agent：QA 验收代理（V&V + 门禁）
 │   └── skills/
@@ -82,7 +83,7 @@ agent-profiles/
 - `<domain>/AGENTS.md`：领域 Agent 系统提示词，一个领域一份。
 - `<domain>/skills/<skill-name>/SKILL.md`：技能定义，目录名即技能名，一个技能一个目录。
 - 新增领域直接新增同级目录即可，互不影响。
-- **领域划分轴**：可按业务域（如 banking）或职能域（如 engineering / quality-assurance）组织，也可按技术域（如 power-platform）；一域一目录，域内自成体系。维护者向文档（融合指南、扩展指南）与 AGENTS.md 分文件存放，保持 AGENTS.md 为纯系统提示词。
+- **领域划分轴**：职能域（engineering / quality-assurance / business-analysis）与技术域（如 power-platform）一域一目录；业务领域内容以**叠加包**形式挂在职能域 `extensions/` 下（如 business-analysis/extensions/banking.md）。维护者向文档与 AGENTS.md 分文件存放，保持 AGENTS.md 为纯系统提示词。
 
 ---
 
