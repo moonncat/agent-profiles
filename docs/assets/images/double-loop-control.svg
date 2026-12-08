@@ -1,0 +1,134 @@
+<svg viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono','WenQuanYi Micro Hei',monospace">
+        <defs>
+          <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+          </marker>
+          <marker id="arrowhead-cyan" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#22d3ee"/>
+          </marker>
+          <marker id="arrowhead-emerald" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#34d399"/>
+          </marker>
+          <marker id="arrowhead-rose" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#fb7185"/>
+          </marker>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#020617"/><rect width="100%" height="100%" fill="url(#grid)"/>
+
+        <!-- ======== 二阶回路边界（外环） ======== -->
+        <rect x="40" y="70" width="1120" height="180" rx="12" fill="rgba(8, 51, 68, 0.15)" stroke="#22d3ee" stroke-width="1" stroke-dasharray="8,4"/>
+        <text x="56" y="92" fill="#22d3ee" font-size="11" font-weight="600">二阶回路 · DOUBLE LOOP —— 管「控制的规则」</text>
+
+        <!-- W5 台账 -->
+        <rect x="70" y="110" width="190" height="76" rx="6" fill="rgba(76, 29, 149, 0.4)" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="165" y="136" fill="white" font-size="12" font-weight="600" text-anchor="middle">知识 · 台账</text>
+        <text x="165" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">RL-xxx · TTL + 命中计数</text>
+        <text x="165" y="170" fill="#a78bfa" font-size="8" text-anchor="middle">规则的规则 · 自带墓碑</text>
+
+        <!-- W4 执行 -->
+        <rect x="290" y="110" width="190" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+        <text x="385" y="136" fill="white" font-size="12" font-weight="600" text-anchor="middle">裁决 → 执行</text>
+        <text x="385" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">交互裁决卡 · 人拍板</text>
+        <text x="385" y="170" fill="#22d3ee" font-size="8" text-anchor="middle">落载体：skill / 卡点 / 模板</text>
+
+        <!-- W3 决策 -->
+        <rect x="510" y="110" width="190" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+        <text x="605" y="136" fill="white" font-size="12" font-weight="600" text-anchor="middle">决策</text>
+        <text x="605" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">至多一条规则变更提案</text>
+        <text x="605" y="170" fill="#fb7185" font-size="8" text-anchor="middle">硬卡点 > 自动检查 > 修订/删除</text>
+
+        <!-- W2 比较 -->
+        <rect x="730" y="110" width="190" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+        <text x="825" y="136" fill="white" font-size="12" font-weight="600" text-anchor="middle">比较</text>
+        <text x="825" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">健康线 + 触发判据</text>
+        <text x="825" y="170" fill="#94a3b8" font-size="8" text-anchor="middle">同类问题≥2 / 卡点被绕过 / 振荡</text>
+
+        <!-- W1 感知 -->
+        <rect x="950" y="110" width="190" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+        <text x="1045" y="136" fill="white" font-size="12" font-weight="600" text-anchor="middle">感知 · 指标快照</text>
+        <text x="1045" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">时滞 / 返工率 / 派发延迟</text>
+        <text x="1045" y="170" fill="#94a3b8" font-size="8" text-anchor="middle">滞留 / CI 红率</text>
+
+        <!-- 外环链路（右→左）与回环 -->
+        <line x1="948" y1="148" x2="922" y2="148" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowhead-cyan)"/>
+        <line x1="728" y1="148" x2="702" y2="148" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowhead-cyan)"/>
+        <line x1="508" y1="148" x2="482" y2="148" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowhead-cyan)"/>
+        <line x1="288" y1="148" x2="262" y2="148" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowhead-cyan)"/>
+        <path d="M 165 190 L 165 216 L 1045 216 L 1045 190" fill="none" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="4,4" marker-end="url(#arrowhead-cyan)"/>
+        <text x="605" y="232" fill="#22d3ee" font-size="8" text-anchor="middle">外环闭环：每轮顺手 +1 命中计数，台账是二阶自己的传感器</text>
+
+        <!-- ③ 限幅自约束 -->
+        <path d="M 560 106 Q 605 78 650 106" fill="none" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="3,3" marker-end="url(#arrowhead-rose)"/>
+        <text x="605" y="66" fill="#fb7185" font-size="8" text-anchor="middle">③ 限幅：至多一条/轮（防过度控制）</text>
+
+        <!-- ④ 自指熔断 -->
+        <path d="M 1000 106 Q 1045 78 1090 106" fill="none" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="3,3" marker-end="url(#arrowhead-rose)"/>
+        <text x="1045" y="66" fill="#fb7185" font-size="8" text-anchor="middle">④ 自指熔断：降频 · 退役 · 自灭</text>
+
+        <!-- ======== 一阶回路边界（内环） ======== -->
+        <rect x="130" y="300" width="940" height="180" rx="12" fill="rgba(6, 78, 59, 0.12)" stroke="#34d399" stroke-width="1" stroke-dasharray="8,4"/>
+        <text x="146" y="322" fill="#34d399" font-size="11" font-weight="600">一阶回路 · SINGLE LOOP —— 管代码行为</text>
+
+        <!-- C1..C5 -->
+        <rect x="150" y="340" width="168" height="76" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="234" y="366" fill="white" font-size="12" font-weight="600" text-anchor="middle">感知</text>
+        <text x="234" y="384" fill="#94a3b8" font-size="9" text-anchor="middle">编译器 / 测试+变异</text>
+        <text x="234" y="400" fill="#34d399" font-size="8" text-anchor="middle">CI 闸门（对执行器只读）</text>
+
+        <rect x="338" y="340" width="168" height="76" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="422" y="366" fill="white" font-size="12" font-weight="600" text-anchor="middle">比较</text>
+        <text x="422" y="384" fill="#94a3b8" font-size="9" text-anchor="middle">实现 vs 契约基线</text>
+        <text x="422" y="400" fill="#34d399" font-size="8" text-anchor="middle">无测量证据不涂绿</text>
+
+        <rect x="526" y="340" width="168" height="76" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="610" y="366" fill="white" font-size="12" font-weight="600" text-anchor="middle">决策</text>
+        <text x="610" y="384" fill="#94a3b8" font-size="9" text-anchor="middle">REQ → DES → TDD → DEP</text>
+        <text x="610" y="400" fill="#34d399" font-size="8" text-anchor="middle">按既有规则办（谁定的规则？外环）</text>
+
+        <rect x="714" y="340" width="168" height="76" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="798" y="366" fill="white" font-size="12" font-weight="600" text-anchor="middle">执行</text>
+        <text x="798" y="384" fill="#94a3b8" font-size="9" text-anchor="middle">派发 / 合并 / 闸门</text>
+        <text x="798" y="400" fill="#34d399" font-size="8" text-anchor="middle">小步可逆 · 幂等</text>
+
+        <rect x="902" y="340" width="168" height="76" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="986" y="366" fill="white" font-size="12" font-weight="600" text-anchor="middle">产物 · 账本</text>
+        <text x="986" y="384" fill="#94a3b8" font-size="9" text-anchor="middle">代码 / PR / 工单评论</text>
+        <text x="986" y="400" fill="#34d399" font-size="8" text-anchor="middle">权威审计面 = 工单账本</text>
+
+        <!-- 内环链路与回环 -->
+        <line x1="320" y1="378" x2="334" y2="378" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrowhead-emerald)"/>
+        <line x1="508" y1="378" x2="522" y2="378" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrowhead-emerald)"/>
+        <line x1="696" y1="378" x2="710" y2="378" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrowhead-emerald)"/>
+        <line x1="884" y1="378" x2="898" y2="378" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrowhead-emerald)"/>
+        <path d="M 986 420 L 986 452 L 234 452 L 234 420" fill="none" stroke="#34d399" stroke-width="1.2" stroke-dasharray="4,4" marker-end="url(#arrowhead-emerald)"/>
+        <text x="610" y="468" fill="#34d399" font-size="8" text-anchor="middle">内环闭环：感知 → 比较 → 决策 → 执行 → 产物 → 再感知</text>
+
+        <!-- ======== 两环之间的边 ======== -->
+        <!-- ① 账本 → 指标快照（上行） -->
+        <path d="M 986 338 L 986 268 Q 986 258 996 258 L 1030 258 Q 1040 258 1040 248 L 1040 190" fill="none" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowhead-cyan)"/>
+        <text x="900" y="252" fill="#22d3ee" font-size="9" text-anchor="end">① 取数：工单账本 = 二阶唯一传感器数据源</text>
+
+        <!-- ② 规则变更 → 一阶载体（下行） -->
+        <path d="M 385 190 L 385 286" fill="none" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowhead-cyan)"/>
+        <text x="398" y="262" fill="#22d3ee" font-size="9">② 规则变更落载体：skill / 卡点 / 模板 —— 改规则，不改代码</text>
+
+        <!-- ======== 图例（边界之外） ======== -->
+        <text x="40" y="530" fill="white" font-size="10" font-weight="600">Legend · 图例</text>
+        <rect x="40" y="544" width="16" height="10" rx="2" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1"/>
+        <text x="62" y="552" fill="#94a3b8" font-size="8">二阶要素（管规则）</text>
+        <rect x="200" y="544" width="16" height="10" rx="2" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1"/>
+        <text x="222" y="552" fill="#94a3b8" font-size="8">一阶要素（管代码行为）</text>
+        <rect x="380" y="544" width="16" height="10" rx="2" fill="rgba(76, 29, 149, 0.4)" stroke="#a78bfa" stroke-width="1"/>
+        <text x="402" y="552" fill="#94a3b8" font-size="8">知识载体（台账）</text>
+        <line x1="530" y1="549" x2="556" y2="549" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="3,3"/>
+        <text x="562" y="552" fill="#94a3b8" font-size="8">自约束 / 熔断（限幅、自灭）</text>
+        <line x1="740" y1="549" x2="766" y2="549" stroke="#22d3ee" stroke-width="2"/>
+        <text x="772" y="552" fill="#94a3b8" font-size="8">两环之间的边（① ②）</text>
+        <rect x="40" y="566" width="16" height="10" rx="2" fill="transparent" stroke="#22d3ee" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="62" y="574" fill="#94a3b8" font-size="8">回路边界（MAPE-K 五步各自成环）</text>
+        <text x="40" y="602" fill="#475569" font-size="8">理论锚：Argyris &amp; Schön 双环学习 —— 内环在既定规则下改行为，外环改规则本身</text>
+      </svg>
