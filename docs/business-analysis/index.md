@@ -1,4 +1,4 @@
-# Banking · 银行业务域
+# Business Analysis · 业务分析域
 
 <div class="hero hero-slim" markdown="0">
   <div class="hero-inner">
@@ -28,15 +28,17 @@
 
 > In integration-heavy estates the most expensive failure is *changing system A without knowing system B must follow* — so consumers, owners and change impact are required fields, not prose.
 
-## Kernel + extension hooks
+## Generic kernel + domain overlays
 
-This domain ships as a **universal kernel with `<!-- BANK-EXTENSION -->` hooks**: kernel rules never change; banking-specific constraints (regulatory baselines, data classification, segregation of duties) are layered at the marked insertion points.
+The kernel is **domain-neutral**: every domain-specific detail is injected at `<!-- DOMAIN-EXTENSION -->` hooks via an overlay pack. Overlay packs live in `extensions/` and are maintainer-facing (not loaded into the agent).
 
-> Constraints must be verifiable, traceable, and institutionally sourced — anything unverifiable never enters the readiness/completion criteria.
+| Overlay | Domain |
+|---|---|
+| [banking.md](../src/business-analysis/extensions/banking.md) | Banking: regulatory baselines, data classification, segregation of duties, release windows |
 
-- Maintainer-facing fusion steps: [BANK-EXTENSION-GUIDE.md](../src/banking/BANK-EXTENSION-GUIDE.md)
-- Agent definition: [AGENTS.md](../src/banking/AGENTS.md) *(Chinese source)*
+> New domain? Copy `extensions/banking.md` as a template — kernel rules never change, only constraints and fields are added.
 
 ## Read the source
 
-The source keeps the established 14-section skeleton — identity → value hierarchy → scope → autonomy matrix → schemas → decomposition method → readiness criteria → workflow → metrics → memory → communication → tooling → self-check → hard stops — ending with a one-line mnemonic.
+- Agent definition: [AGENTS.md](../src/business-analysis/AGENTS.md) *(Chinese source)*
+- The source keeps the established 14-section skeleton — identity → value hierarchy → scope → autonomy matrix → schemas → decomposition method → readiness criteria → workflow → metrics → memory → communication → tooling → self-check → hard stops — ending with a one-line mnemonic.
