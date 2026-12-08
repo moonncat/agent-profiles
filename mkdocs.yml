@@ -62,10 +62,11 @@ nav:
       - pipeline-meta-review:
           - Overview: engineering/skills/pipeline-meta-review/index.md
           - SKILL.md: src/engineering/skills/pipeline-meta-review/SKILL.md
-  - Banking:
-      - Overview: banking/index.md
-      - AGENTS.md: src/banking/AGENTS.md
-      - Extension Guide: src/banking/BANK-EXTENSION-GUIDE.md
+  - Business Analysis:
+      - Overview: business-analysis/index.md
+      - AGENTS.md: src/business-analysis/AGENTS.md
+      - Domain Overlays:
+          - banking: src/business-analysis/extensions/banking.md
   - Quality Assurance:
       - Overview: quality-assurance/index.md
       - AGENTS.md: src/quality-assurance/AGENTS.md

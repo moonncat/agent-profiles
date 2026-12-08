@@ -16,7 +16,7 @@ DEST = ROOT / "docs" / "src"
 # (source dir, banner link back to English overview page — target relative to docs/)
 GROUPS = [
     ("engineering", "engineering/index.md"),
-    ("banking", "banking/index.md"),
+    ("business-analysis", "business-analysis/index.md"),
     ("quality-assurance", "quality-assurance/index.md"),
     ("power-platform", "power-platform/index.md"),
 ]
