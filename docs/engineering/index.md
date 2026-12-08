@@ -17,12 +17,26 @@
 | **Sensor discipline** | Compilers &gt; architecture guards &gt; tests + mutation score &gt; churn &gt; metrics &gt; **LLM self-review (highest bias, never the only feedback)** |
 | **Hard stop** | Tampering with sensors to pass a gate = Goodhart = self-destructed loop |
 
+## Control model · 双环控制（一阶 × 二阶） { #control-model }
+
+<img src="../assets/images/double-loop-control.svg" alt="Double-Loop Control: the inner single loop governs code behavior; the outer double loop governs the rules" style="max-width:100%;border-radius:8px;">
+
+- **Inner loop (single loop)** — governs code behavior: sense → compare → decide → act → artifacts, always against the contract baseline.
+- **Outer loop (double loop)** — governs the *rules* themselves: metrics read from the ticket ledger → trigger criteria → **at most one** rule change per round → human ruling → carriers (skill / gate / template) → ledger with TTL + hit counts.
+- **Only four edges connect the loops** — ① ledger → sensor (the ticket ledger is the meta loop's only data source), ② rule change → carrier (it changes rules, never code), ③ rate limit (anti-overshoot), ④ self-terminating breakers (the meta loop is itself closed — it slows down and retires itself by data).
+
+Theory anchor: Argyris & Schön double-loop learning — the inner loop improves action under given rules; the outer loop improves the rules.
+
 ## Skills in this domain
 
 | Skill | What it does |
 |---|---|
 | [unit-test-designer](skills/unit-test-designer/index.md) | Design & review Java/C# unit tests with mutation score as the sufficiency metric — theory→rules mapping, phased workflow, stop criteria |
-| [github-jenkins-opencode](../src/engineering/skills/github-jenkins-opencode/SKILL.md) | Issue-driven delivery pipeline (git hosting + Jenkins + AI coding executor): comment state machine, gate lanes, idempotent dispatch |
+| [github-jenkins-opencode](skills/github-jenkins-opencode/index.md) | Issue-driven delivery pipeline (git hosting + Jenkins + AI coding executor): comment state machine, gate lanes, idempotent dispatch |
+| [agent-scheduler-hardening](skills/agent-scheduler-hardening/index.md) | Scheduler reliability contract: budget consistency, hard-kill evidence, artifact hygiene, overlap reading |
+| [headless-agent-guardrails](skills/headless-agent-guardrails/index.md) | Unattended executor guardrails: approval loops, question governance, stuck-detection and self-healing, functional probes |
+| [opencode-orchestration](skills/opencode-orchestration/index.md) | Executor dispatch orchestration: ticket pickup, idempotent dispatch, unblocking, exception recovery |
+| [pipeline-meta-review](skills/pipeline-meta-review/index.md) | Second-order review of the delivery pipeline: sensor-based assessment, minimal rule evolution, TTL/hit counts, self-terminating breakers |
 
 ## Why theory → rules
 

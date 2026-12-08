@@ -48,13 +48,20 @@ nav:
           - Overview: engineering/skills/unit-test-designer/index.md
           - SKILL.md: src/engineering/skills/unit-test-designer/SKILL.md
       - github-jenkins-opencode:
+          - Overview: engineering/skills/github-jenkins-opencode/index.md
           - SKILL.md: src/engineering/skills/github-jenkins-opencode/SKILL.md
       - headless-agent-guardrails:
+          - Overview: engineering/skills/headless-agent-guardrails/index.md
           - SKILL.md: src/engineering/skills/headless-agent-guardrails/SKILL.md
       - opencode-orchestration:
+          - Overview: engineering/skills/opencode-orchestration/index.md
           - SKILL.md: src/engineering/skills/opencode-orchestration/SKILL.md
       - agent-scheduler-hardening:
+          - Overview: engineering/skills/agent-scheduler-hardening/index.md
           - SKILL.md: src/engineering/skills/agent-scheduler-hardening/SKILL.md
+      - pipeline-meta-review:
+          - Overview: engineering/skills/pipeline-meta-review/index.md
+          - SKILL.md: src/engineering/skills/pipeline-meta-review/SKILL.md
   - Business Analysis:
       - Overview: business-analysis/index.md
       - AGENTS.md: src/business-analysis/AGENTS.md
@@ -81,6 +88,7 @@ nav:
               - 05 Checklists & Templates: src/power-platform/skills/power-platform-migration/references/05-checklists-and-templates.md
               - 06 Decision Tree: src/power-platform/skills/power-platform-migration/references/06-decision-tree.md
               - 07 Agent Execution Loop: src/power-platform/skills/power-platform-migration/references/07-agent-execution-loop.md
+              - 08 Source Tracing: src/power-platform/skills/power-platform-migration/references/08-source-tracing.md
               - Conventions: src/power-platform/skills/power-platform-migration/references/conventions.md
               - Platform Constraints: src/power-platform/skills/power-platform-migration/references/platform-constraints.md
 

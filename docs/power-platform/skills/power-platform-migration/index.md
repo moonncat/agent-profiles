@@ -33,4 +33,4 @@ Written down, never by feel: no `COVERED` without `file:line`/executed-case evid
 ## Read the source
 
 - [SKILL.md (Chinese)](../../../src/power-platform/skills/power-platform-migration/SKILL.md)
-- [References index](../../index.md#skill-references) — 10 playbooks
+- [References index](../../index.md#skill--references) — 11 playbooks
