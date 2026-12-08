@@ -1,0 +1,36 @@
+# oracle-spec.template.yaml — test-oracle-design canonical example
+# Fill every field; comments document the contract. Validate with:
+#   python3 scripts/validate_oracle.py assets/oracle-spec.template.yaml
+oracle_id: ORQ-2026-001
+requirement_id: REQ-1024            # required — traceability anchor; no oracle without it
+intent: "Reject the transfer on insufficient balance and return an explicit error code"
+type: specification                  # specification | metamorphic | differential | property |
+                                     # derived_baseline | rubric | statistical
+semantic_owner: ba_agent             # who owns "what counts as correct"
+mechanism_owner: qa_agent            # who owns "how it is judged"
+preconditions: ["Account exists and is in normal status"]
+inputs: [{balance: 0, amount: 1}]
+invariants: ["Balance must never become negative", "A failed transaction must not produce a ledger entry"]
+expected:
+  kind: assertion                    # assertion | relation | distribution | score
+  expr: "resp.status == 400 && resp.error_code == 'INSUFFICIENT_FUNDS'"
+  tolerance: null                    # required for numerical / non-deterministic cases
+  sampling: {runs: 1, aggregation: all}   # aggregation: all | majority | mean | median | max | min
+falsification: "balance=100, amount=1 must be judged pass; balance=0, amount=1 must be judged fail"
+failure_class_map:
+  timeout: env_flake
+  schema_mismatch: oracle_defect
+risk_tier: high                      # low | medium | high
+status: draft                        # draft | reviewed | signed
+signed_by: null                      # required when status: signed
+
+# --- type-specific required fields ---------------------------------
+# derived_baseline:
+#   baseline_source: "run-2026-11-02#golden"   # where the baseline came from
+#   expiry: "2027-03-01"                       # baseline dies here; no immortal baselines
+# statistical:
+#   tolerance: 0.02
+#   sampling: {runs: 30, aggregation: median}
+# rubric:
+#   schema_ref: "assets/rubric-score.schema.json"
+#   allowed_values: [1, 2, 3, 4, 5]
