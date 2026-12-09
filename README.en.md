@@ -65,6 +65,7 @@ agent-profiles/
 │   └── skills/
 │       └── auditable-testing/         #     skill: auditable test delivery
 │           ├── SKILL.md
+│           ├── references/             #     UI/UX common-sense anti-pattern criteria
 │           ├── templates/             #     case spec + step-evidence helper
 │           └── scripts/               #     report generator (zero-dependency)
 ├── power-platform/                    # domain: Power Platform migration (technology domain)

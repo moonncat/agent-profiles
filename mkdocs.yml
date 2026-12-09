@@ -73,6 +73,8 @@ nav:
       - auditable-testing:
           - Overview: quality-assurance/skills/auditable-testing/index.md
           - SKILL.md: src/quality-assurance/skills/auditable-testing/SKILL.md
+          - References:
+              - UI/UX Common Sense: src/quality-assurance/skills/auditable-testing/references/ui-ux-common-sense.md
   - Power Platform:
       - Overview: power-platform/index.md
       - AGENTS.md: src/power-platform/AGENTS.md

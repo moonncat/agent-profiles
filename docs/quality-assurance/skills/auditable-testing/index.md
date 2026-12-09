@@ -32,6 +32,12 @@ A screenshot is evidence; an assertion is the oracle. Every step must leave a tr
 | `templates/evidence-step.ts` | Step evidence helper (screenshot + data + assertion recording) |
 | `scripts/generate-report.mjs` | Zero-dependency report generator — the only judge (R-10) |
 
+## References
+
+| File | Role |
+|---|---|
+| [`references/ui-ux-common-sense.md`](../../../src/quality-assurance/skills/auditable-testing/references/ui-ux-common-sense.md) | UI/UX business-common-sense anti-patterns → auditable criteria (40 items: data display, forms, feedback, errors, scale, state, permissions, i18n/a11y) |
+
 ## Read the source
 
 - [SKILL.md (Chinese)](../../../src/quality-assurance/skills/auditable-testing/SKILL.md)

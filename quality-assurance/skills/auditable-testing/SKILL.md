@@ -141,6 +141,7 @@ provenance: 可审计测试交付实践提炼（匿名化）；规则对齐 qual
 - [ ] report.md 含 `ac_not_verified` 与 residual_risks（R-03）
 - [ ] verdict 由生成器机械判定且与明细一致（R-10）
 - [ ] 页眉含 run_id / commit / 时间戳（R-09）
+- [ ] UI/UX 类验收项已逐条过 `references/ui-ux-common-sense.md` 判据（命中反模式即 fail，附证据）
 
 ---
 
@@ -172,6 +173,8 @@ provenance: 可审计测试交付实践提炼（匿名化）；规则对齐 qual
 ```
 quality-assurance/skills/auditable-testing/
 ├── SKILL.md
+├── references/
+│   └── ui-ux-common-sense.md # UI/UX 业务常识反模式与可审计判据（40 条）
 ├── templates/
 │   ├── test-case.yaml        # 用例规格模板（§6.2 + 步骤级扩展）
 │   └── evidence-step.ts      # 步骤证据助手（截图 + 数据 + 断言记录）

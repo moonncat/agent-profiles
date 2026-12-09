@@ -65,6 +65,7 @@ agent-profiles/
 │   └── skills/
 │       └── auditable-testing/         #     技能：可审计测试交付
 │           ├── SKILL.md
+│           ├── references/             #     UI/UX 业务常识反模式与可审计判据
 │           ├── templates/             #     用例规格 + 步骤证据助手
 │           └── scripts/               #     报告生成器（零依赖）
 ├── power-platform/                    # 领域：Power Platform 迁移（技术域）
